@@ -217,6 +217,9 @@ This project provided an opportunity to apply data analytics concepts to a retai
 From data cleaning and SQL analysis to dashboard development, the project strengthened my practical understanding of data analytics and business performance analysis.
 
 ---
+## Power BI Dashboard
+
+![BigBasket Power BI Dashboard](BigBasket_Dashboard.png)
 
 **Project Category:** End-to-End Data Analytics  
 **Domain:** Retail & E-commerce  
